@@ -1,0 +1,33 @@
+/* ... existing styles ... */
+
+.unified-doc-block {
+    margin-bottom: 2rem;
+    border: 1px solid var(--ifm-color-emphasis-300);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.controls {
+    padding: 1rem;
+    background: var(--ifm-background-surface-color);
+    border-top: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.explain-button {
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: var(--ifm-color-primary);
+    color: white;
+    border: none;
+}
+
+.results {
+    padding: 1rem;
+    background: var(--ifm-background-surface-color);
+    border-top: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.explanation, .documentation {
+    margin-bottom: 1rem;
+}

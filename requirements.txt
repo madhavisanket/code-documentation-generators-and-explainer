@@ -1,0 +1,13 @@
+streamlit==1.32.0
+matplotlib==3.8.2
+numpy==1.24.3
+typing-extensions==4.9.0
+pyinstaller==6.3.0
+pygments==2.17.2
+javalang==0.13.0
+esprima==4.0.1
+antlr4-python3-runtime==4.13.1
+markdown==3.5.2
+docutils==0.20.1
+reportlab==4.0.8 
++
